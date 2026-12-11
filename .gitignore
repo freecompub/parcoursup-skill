@@ -1,0 +1,10 @@
+# Cache des réponses API (régénéré automatiquement)
+.cache/
+**/.cache/
+# Python
+__pycache__/
+*.pyc
+# macOS
+.DS_Store
+# Données personnelles (ne jamais versionner)
+ma-liste-voeux-*.md

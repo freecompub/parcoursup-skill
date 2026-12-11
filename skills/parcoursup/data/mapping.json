@@ -1,0 +1,292 @@
+{
+  "_doc": "Pont entre les nomenclatures des deux jeux de donnees. 'fili_to_regroup' : fili (fr-esr-parcoursup) -> regroupement_de_formations (dataset doublettes). 'licence_mention_to_regroup' : fil_lib_voe_acc -> regroupement, pour fili=Licence et Licence_Las. 'cpge_to_regroup' : prefixe de fil_lib_voe_acc -> regroupement CPGE. 'bts_but_service_kw' / 'bts_but_production_kw' : mots-cles pour trancher Production vs Service. 'reussite_secteur' / 'reussite_grande_discipline' : regroupement -> discipline du jeu fr-esr-parcours-et-reussite-des-bacheliers-en-licence (surcharges ; le reste est rattache par normalisation du libelle).",
+  "specialites": {
+    "Mathématiques Spécialité": [
+      "maths",
+      "math",
+      "mathematiques",
+      "mathematique"
+    ],
+    "Physique-Chimie Spécialité": [
+      "pc",
+      "physique chimie",
+      "physique-chimie",
+      "physique",
+      "chimie"
+    ],
+    "Sciences de la vie et de la Terre Spécialité": [
+      "svt",
+      "sciences de la vie et de la terre",
+      "bio"
+    ],
+    "Sciences Economiques et Sociales Spécialité": [
+      "ses",
+      "sciences economiques et sociales",
+      "eco"
+    ],
+    "Histoire-Géographie, Géopolitique et Sciences politiques": [
+      "hggsp",
+      "hgg",
+      "histoire geo",
+      "histoire-geographie",
+      "geopolitique"
+    ],
+    "Humanités, Littérature et Philosophie": [
+      "hlp",
+      "humanites",
+      "philo",
+      "philosophie",
+      "litterature"
+    ],
+    "Langues, littératures et cultures étrangères et régionales": [
+      "llcer",
+      "llce",
+      "langues",
+      "anglais",
+      "espagnol",
+      "allemand"
+    ],
+    "Numérique et Sciences Informatiques": [
+      "nsi",
+      "informatique",
+      "numerique"
+    ],
+    "Sciences de l'ingénieur et sciences physiques": [
+      "si",
+      "sciences de l ingenieur",
+      "ingenieur"
+    ],
+    "Éducation physique, pratiques et culture sportives": [
+      "eppcs",
+      "eps",
+      "sport",
+      "education physique"
+    ],
+    "Art": [
+      "art",
+      "arts",
+      "arts plastiques",
+      "musique",
+      "theatre",
+      "cinema",
+      "danse"
+    ],
+    "Littérature et langues et cultures de l'Antiquité": [
+      "llca",
+      "latin",
+      "grec",
+      "antiquite"
+    ],
+    "Biologie/Ecologie": [
+      "biologie ecologie",
+      "bio-ecologie",
+      "ecologie"
+    ]
+  },
+  "fili_to_regroup": {
+    "PASS": [
+      "PASS"
+    ],
+    "Licence_Las": [
+      "Licence L.AS"
+    ],
+    "Ecole d'Ingénieur": [
+      "Ecoles d'ingénieurs"
+    ],
+    "Ecole de Commerce": [
+      "Ecoles de Commerce"
+    ],
+    "IFSI": [
+      "D.E sanitaire"
+    ],
+    "EFTS": [
+      "D.E social"
+    ]
+  },
+  "licence_mention_to_regroup": {
+    "Mathématiques": "Licence Mathématiques",
+    "Mathématiques et informatique": "Licence Mathématiques et informatique",
+    "Mathématiques et informatique appliquées aux sciences humaines et sociales": "Licence MASS",
+    "Informatique": "Licence Informatique",
+    "Physique": "Licence Physique",
+    "Chimie": "Licence Chimie",
+    "Physique, chimie": "Licence Physique et chimie",
+    "Sciences de la vie": "Licence Sciences de la vie, biologie, santé",
+    "Sciences pour la santé": "Licence Sciences de la vie, biologie, santé",
+    "Sciences de la vie et de la terre": "Licence Pluri Sciences de la vie, de la santé, de la terre et de l univers",
+    "Sciences de la terre": "Licence Sciences de l univers, de la terre, de l espace",
+    "Sciences et Techniques des Activités Physiques et Sportives": "Licence STAPS",
+    "Droit": "Licence Sciences juridiques",
+    "Economie": "Licence Sciences économiques",
+    "Economie et gestion": "Licence Pluri Sciences économiques - Gestion",
+    "Gestion": "Licence Sciences de gestion",
+    "Administration économique et sociale": "Licence AES",
+    "Administration et Echanges internationaux": "Licence AES",
+    "Psychologie": "Licence Psychlogie, Sciences cognitives",
+    "Sociologie": "Licence Sociologie, Démographie",
+    "Géographie et aménagement": "Licence Géographie",
+    "Histoire": "Licence Histoire",
+    "Philosophie": "Licence Philosophie, Epistémologie",
+    "Arts": "Licence Arts",
+    "Arts plastiques": "Licence Arts",
+    "Arts du spectacle": "Licence Arts",
+    "Etudes théâtrales": "Licence Arts",
+    "Musicologie": "Licence Arts",
+    "Histoire de l'art et archéologie": "Licence Archéologie, Ethno, Préhistoire, Anthropologie",
+    "Sciences de l'Homme, Anthropologie, Ethnologie": "Licence Archéologie, Ethno, Préhistoire, Anthropologie",
+    "Langues, littératures et civilisations étrangères et régionales": "Licence Langues et littératures étrangères",
+    "Langues étrangères appliquées": "Licence LEA",
+    "Lettres": "Licence Langues et littératures françaises",
+    "Humanités": "Licence Pluri Lettres - Langues - Sciences humaines",
+    "Sciences du langage": "Licence Sciences du langage - Linguistique",
+    "Information et communication": "Licence Sciences de l information et de la communication",
+    "Science politique": "Licence Sciences politiques",
+    "Sciences de l'éducation et de la formation": "Licence Sciences de l'éducation",
+    "Sciences sociales": "Licence Pluri Sciences humaines et sociales",
+    "Sciences sanitaires et sociales": "Licence Pluri Sciences humaines et sociales",
+    "Etudes européennes et internationales": "Licence Pluri Sciences humaines et sociales",
+    "Sciences et technologies": "Licence Sciences et technologies industrielles",
+    "Sciences pour l'ingénieur": "Licence Sciences et technologies industrielles",
+    "Electronique, énergie électrique, automatique": "Licence Electronique, Génie électrique, EEA",
+    "Génie civil": "Licence Génie civil",
+    "Mécanique": "Licence Mécanique, Génie mécanique, Ingénierie mécanique",
+    "Formation générale aux métiers de l'ingénieur": "Licence Formation générale aux métiers de l ingénieur",
+    "Théologie": "Licence Sciences religieuses",
+    "Théologie catholique": "Licence Sciences religieuses",
+    "Théologie protestante": "Licence Sciences religieuses"
+  },
+  "cpge_to_regroup": {
+    "MPSI": "CPGE S",
+    "MP2I": "CPGE S",
+    "PCSI": "CPGE S",
+    "PTSI": "CPGE S",
+    "BCPST": "CPGE S",
+    "TSI": "CPGE S",
+    "TB": "CPGE S",
+    "TPC": "CPGE S",
+    "ENS Rennes D1": "CPGE L",
+    "ENS Cachan D2": "CPGE ECG",
+    "Lettres": "CPGE L",
+    "B/L": "CPGE L",
+    "Ecole nationale des Chartes": "CPGE L",
+    "Option lettres et sciences humaines (St Cyr)": "CPGE L",
+    "Ecole normale supérieure Paris Saclay": "CPGE L",
+    "ECG": "CPGE ECG",
+    "ECT": "CPGE ECG"
+  },
+  "bts_but_production_kw": [
+    "electrotechnique",
+    "electronique",
+    "informatique",
+    "reseaux",
+    "cybersecurite",
+    "maintenance",
+    "automatique",
+    "conception",
+    "production",
+    "industriel",
+    "batiment",
+    "mecanique",
+    "productique",
+    "genie civil",
+    "genie electrique",
+    "genie mecanique",
+    "genie chimique",
+    "genie des procedes",
+    "genie industriel",
+    "genie biologique",
+    "materiaux",
+    "mesures physiques",
+    "chimie",
+    "energie",
+    "energetique",
+    "fluide",
+    "domotique",
+    "soudage",
+    "travaux publics",
+    "topographie",
+    "plastiques",
+    "textile",
+    "bois",
+    "agricole",
+    "agronomie",
+    "aliment",
+    "biotechnologie",
+    "environnement",
+    "hygiene securite",
+    "qualite",
+    "science des donnees",
+    "multimedia",
+    "systemes",
+    "vehicules",
+    "aeronautique",
+    "metiers de la transition",
+    "numerique"
+  ],
+  "bts_but_service_kw": [
+    "commercial",
+    "commercialisation",
+    "comptabilite",
+    "gestion",
+    "management",
+    "negociation",
+    "relation client",
+    "assurance",
+    "banque",
+    "immobilier",
+    "tourisme",
+    "communication",
+    "hotellerie",
+    "restauration",
+    "esthetique",
+    "social",
+    "sanitaire",
+    "juridique",
+    "notarial",
+    "logistique",
+    "transport",
+    "secretariat",
+    "pme",
+    "administrative",
+    "ressources humaines",
+    "economie sociale familiale",
+    "carrieres sociales",
+    "carrieres juridiques",
+    "information communication",
+    "dietetique",
+    "animation",
+    "support a l action",
+    "professions immobilieres"
+  ],
+  "reussite_secteur": {
+    "Licence LEA": "Langues étrangères appliquées",
+    "Licence Psychlogie, Sciences cognitives": "Psychologie",
+    "Licence AES": "Administration économique et sociale",
+    "Licence Pluri Sciences économiques - Gestion": "Pluridisciplinaire sciences économiques et gestion",
+    "Licence Sciences de l information et de la communication": "Sciences de l'information et la communication",
+    "Licence Pluri Droit - Sciences éco - AES": "Pluridisciplinaire droit, sciences politiques",
+    "Licence Sciences de la vie, biologie, santé": "Sciences de la vie",
+    "Licence Sciences du langage - Linguistique": "Sciences du langage, linguistique",
+    "Licence MASS": "Mathématiques appliquées et sciences sociales",
+    "Licence Mathématiques et informatique": "Mathématique et informatique",
+    "Licence Archéologie, Ethno, Préhistoire, Anthropologie": "Archéologie, ethnologie, préhistoire",
+    "Licence Pluri Sciences de la vie, de la santé, de la terre et de l univers": "Pluridisciplinaire sciences de la vie, de la santé, de la terre et de l'univers",
+    "Licence Sciences de l univers, de la terre, de l espace": "Sciences de l'univers",
+    "Licence Sciences et technologies industrielles": "Technologie et sciences industrielles",
+    "Licence Formation générale aux métiers de l ingénieur": "Formation générale aux métiers de l'ingénieur",
+    "Licence Electronique, Génie électrique, EEA": "Électronique, génie électrique",
+    "Licence Mécanique, Génie mécanique, Ingénierie mécanique": "Mécanique, génie mécanique",
+    "Licence Pluri Sciences humaines et sociales": "Pluridisciplinaire sciences humaines et sociales",
+    "Licence Pluri Lettres - Langues - Sciences humaines": "Pluridisciplinaire lettres, langues, sciences humaines",
+    "Licence Pluri Sciences": "Pluridisciplinaire sciences",
+    "Licence Pluri Sciences fondamentales et applications": "Pluridisciplinaire sciences fondamentales et applications",
+    "Licence Pluri Lettres - Sciences du langage - Arts": "Pluridisciplinaire lettres, sciences du langage, arts",
+    "Licence Pluri Langues": "Pluridisciplinaire langues",
+    "PASS": "Médecine"
+  },
+  "reussite_grande_discipline": {
+    "Licence - Droit-économie-gestion": "Droit, gestion, économie, AES",
+    "Licence - Sciences humaines et sociales": "Lettres, langues et sciences humaines",
+    "Licence - Sciences - technologies - santé": "Sciences et sciences de l'ingénieur"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "freecompub",
+  "owner": {
+    "name": "freecompub",
+    "url": "https://github.com/freecompub"
+  },
+  "description": "Skills et plugins Claude Code par freecompub",
+  "plugins": [
+    {
+      "name": "parcoursup",
+      "source": "./",
+      "description": "Aide a l'orientation post-bac : liste de voeux Parcoursup a partir des specialites, criteres d'examen des formations, reussite et debouches par etablissement (donnees ouvertes officielles).",
+      "category": "education",
+      "tags": ["parcoursup", "orientation", "post-bac", "education"]
+    }
+  ]
+}

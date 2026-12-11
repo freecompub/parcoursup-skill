@@ -1,0 +1,13 @@
+{
+  "name": "parcoursup",
+  "version": "1.0.0",
+  "description": "Construire une liste de voeux Parcoursup et lire les criteres d'examen des formations, a partir des donnees ouvertes officielles (MESR, SIES, fiches Parcoursup).",
+  "author": {
+    "name": "freecompub",
+    "url": "https://github.com/freecompub"
+  },
+  "homepage": "https://github.com/freecompub/parcoursup-skill",
+  "repository": "https://github.com/freecompub/parcoursup-skill",
+  "license": "MIT",
+  "keywords": ["parcoursup", "orientation", "post-bac", "licence", "education"]
+}
