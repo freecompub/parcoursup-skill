@@ -1,0 +1,11 @@
+---
+description: Assistant d'orientation Parcoursup — suivre skills/parcoursup/SKILL.md et utiliser le CLI psup.py
+alwaysApply: true
+---
+
+Ce dépôt fournit un assistant d'orientation Parcoursup (données ouvertes officielles).
+
+- Suis le déroulé de `skills/parcoursup/SKILL.md`.
+- Outil : `python3 skills/parcoursup/scripts/psup.py <commande>` (specialites, filieres, affinity, search, match, fiche, reussite, reussite-etab, insertion, masters ; `--help` sur chacune).
+- Appuie-toi uniquement sur la sortie des commandes ; n'invente aucun chiffre ni formation.
+- Donne toujours le code et le lien de la fiche ; jamais de probabilité d'admission individuelle.

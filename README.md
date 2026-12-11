@@ -61,6 +61,22 @@ Parle-lui en langage naturel, par exemple :
 
 ---
 
+## 🤝 Compatible avec tous les assistants IA
+
+Le dépôt embarque le fichier d'instructions attendu par chaque outil : il est donc
+reconnu **automatiquement** quand tu ouvres le dossier avec…
+
+- **Claude / Claude Code** — plugin dédié + `CLAUDE.md`
+- **GitHub Copilot** — `.github/copilot-instructions.md`
+- **Google Gemini** (Gemini CLI) — `GEMINI.md`
+- **Cursor** — `.cursor/rules/parcoursup.mdc`
+- **OpenAI Codex & tout agent compatible** — `AGENTS.md` (standard partagé)
+
+Pour n'importe quel autre outil, donne-lui simplement `skills/parcoursup/SKILL.md` — voir la
+[documentation technique](TECHNICAL.md#utiliser-la-skill-avec-nimporte-quelle-ia).
+
+---
+
 ## ℹ️ Bon à savoir
 
 - **Gratuit, rien à installer, aucun compte.** Il interroge des données publiques officielles.

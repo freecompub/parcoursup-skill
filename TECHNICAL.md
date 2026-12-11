@@ -67,6 +67,24 @@ cd parcoursup-skill/skills/parcoursup
 python3 scripts/psup.py specialites
 ```
 
+## Fichiers d'instructions par outil
+
+Pour être reconnu automatiquement par chaque assistant, le dépôt fournit, en plus de la
+skill, le fichier de configuration que chaque écosystème lit à l'ouverture du dossier.
+Tous pointent vers le même cœur (`skills/parcoursup/SKILL.md` + `psup.py`) :
+
+| Outil | Fichier lu |
+|---|---|
+| Claude Code | plugin `.claude-plugin/` + `CLAUDE.md` |
+| GitHub Copilot | `.github/copilot-instructions.md` |
+| Google Gemini (CLI) | `GEMINI.md` |
+| Cursor | `.cursor/rules/parcoursup.mdc` |
+| OpenAI Codex & agents génériques | `AGENTS.md` |
+
+Ces fichiers sont volontairement minces et redondants (mêmes consignes) : chaque outil
+n'en lit qu'un, il doit donc se suffire à lui-même. Pour en ajouter un (Windsurf, Continue…),
+copie le même corps dans le fichier attendu par l'outil.
+
 ## Commandes
 
 | Commande | Rôle |
