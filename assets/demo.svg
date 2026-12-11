@@ -1,44 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 600" font-family="-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
-<rect width="840" height="600" rx="14" fill="#0b0e14"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 610" font-family="-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect width="880" height="610" rx="14" fill="#0b0e14"/>
 <circle cx="28" cy="30" r="6" fill="#ff5f56"/><circle cx="48" cy="30" r="6" fill="#ffbd2e"/><circle cx="68" cy="30" r="6" fill="#27c93f"/>
-<text x="420.0" y="35" text-anchor="middle" fill="#8b949e" font-size="14">🎓 Parcoursup — assistant d'orientation</text>
-<line x1="0" y1="54" x2="840" y2="54" stroke="#2d333b"/>
-<rect x="342" y="74" width="470" height="98" rx="12" fill="#132a44" stroke="#2d333b"/>
-<text x="796" y="102" text-anchor="end" fill="#e6edf3" font-size="15">J'ai maths + physique-chimie, mention très bien.</text>
-<text x="796" y="124" text-anchor="end" fill="#e6edf3" font-size="15">Je vise une licence d'informatique en Occitanie —</text>
-<text x="796" y="146" text-anchor="end" fill="#e6edf3" font-size="15">qu'est-ce que je peux viser ?</text>
-<rect x="28" y="190" width="692" height="386" rx="12" fill="#161b22" stroke="#2d333b"/>
-<text x="46" y="220" fill="#e6edf3" font-size="15">Voici une liste équilibrée, à partir des <tspan fill="#58a6ff">données officielles 2025</tspan> :</text>
-<text x="46" y="252" fill="#8b949e" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Établissement</text>
-<text x="346" y="252" fill="#8b949e" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Ville</text>
-<text x="466" y="252" fill="#8b949e" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Reçoivent</text>
-<text x="566" y="252" fill="#8b949e" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Estimé</text>
-<text x="646" y="252" fill="#8b949e" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Palier</text>
-<line x1="46" y1="261" x2="702" y2="261" stroke="#2d333b"/>
-<text x="46" y="286" fill="#e6edf3" font-size="13.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Institut Cath. Toulouse</text>
-<text x="346" y="286" fill="#8b949e" font-size="13.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Toulouse</text>
-<text x="466" y="286" fill="#e6edf3" font-size="13.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">86%</text>
-<text x="566" y="286" fill="#58a6ff" font-size="13.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">99%</text>
-<circle cx="650" cy="282" r="4" fill="#3fb950"/>
-<text x="660" y="286" fill="#3fb950" font-size="12.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Sécurité</text>
-<text x="46" y="320" fill="#e6edf3" font-size="13.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Univ. Paul Valéry (Béziers)</text>
-<text x="346" y="320" fill="#8b949e" font-size="13.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Béziers</text>
-<text x="466" y="320" fill="#e6edf3" font-size="13.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">84%</text>
-<text x="566" y="320" fill="#58a6ff" font-size="13.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">99%</text>
-<circle cx="650" cy="316" r="4" fill="#3fb950"/>
-<text x="660" y="320" fill="#3fb950" font-size="12.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Sécurité</text>
-<text x="46" y="354" fill="#e6edf3" font-size="13.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Univ. Toulouse III</text>
-<text x="346" y="354" fill="#8b949e" font-size="13.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Toulouse</text>
-<text x="466" y="354" fill="#e6edf3" font-size="13.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">45%</text>
-<text x="566" y="354" fill="#58a6ff" font-size="13.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">56%</text>
-<circle cx="650" cy="350" r="4" fill="#d9a441"/>
-<text x="660" y="354" fill="#d9a441" font-size="12.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Cible</text>
-<text x="46" y="388" fill="#e6edf3" font-size="13.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Univ. de Montpellier</text>
-<text x="346" y="388" fill="#8b949e" font-size="13.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Montpellier</text>
-<text x="466" y="388" fill="#e6edf3" font-size="13.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">33%</text>
-<text x="566" y="388" fill="#58a6ff" font-size="13.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">41%</text>
-<circle cx="650" cy="384" r="4" fill="#d9a441"/>
-<text x="660" y="388" fill="#d9a441" font-size="12.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Cible</text>
-<text x="46" y="436" fill="#8b949e" font-size="12">⚠ Ordre de grandeur sur les admis 2025, pas une probabilité individuelle.</text>
-<text x="46" y="456" fill="#8b949e" font-size="12">Code + lien de la fiche officielle fournis pour chaque formation.</text>
+<text x="440.0" y="35" text-anchor="middle" fill="#8b949e" font-size="14">🎓 Parcoursup — assistant d'orientation</text>
+<line x1="0" y1="54" x2="880" y2="54" stroke="#2d333b"/>
+<rect x="372" y="74" width="480" height="98" rx="12" fill="#132a44" stroke="#2d333b"/>
+<text x="836" y="102" text-anchor="end" fill="#e6edf3" font-size="15">J'ai maths + physique-chimie, mention très bien.</text>
+<text x="836" y="124" text-anchor="end" fill="#e6edf3" font-size="15">Je vise une licence d'informatique en Occitanie —</text>
+<text x="836" y="146" text-anchor="end" fill="#e6edf3" font-size="15">qu'est-ce que je peux viser ?</text>
+<rect x="24" y="190" width="740" height="398" rx="12" fill="#161b22" stroke="#2d333b"/>
+<text x="42" y="220" fill="#e6edf3" font-size="15">Voici une liste équilibrée, à partir des <tspan fill="#58a6ff">données officielles 2025</tspan> :</text>
+<rect x="536" y="232" width="96" height="172" rx="8" fill="#58a6ff" fill-opacity="0.12"/>
+<text x="42" y="252" fill="#8b949e" font-size="12" font-weight="normal" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Établissement</text>
+<text x="332" y="252" fill="#8b949e" font-size="12" font-weight="normal" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Ville</text>
+<text x="450" y="252" fill="#8b949e" font-size="12" font-weight="normal" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Reçoivent</text>
+<text x="550" y="252" fill="#58a6ff" font-size="12" font-weight="bold" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Estimé (toi)</text>
+<text x="658" y="252" fill="#8b949e" font-size="12" font-weight="normal" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Palier</text>
+<line x1="42" y1="261" x2="746" y2="261" stroke="#2d333b"/>
+<text x="42" y="286" fill="#e6edf3" font-size="13.5" font-weight="normal" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Institut Cath. Toulouse</text>
+<text x="332" y="286" fill="#8b949e" font-size="13.5" font-weight="normal" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Toulouse</text>
+<text x="450" y="286" fill="#e6edf3" font-size="13.5" font-weight="normal" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">86%</text>
+<text x="550" y="286" fill="#58a6ff" font-size="13.5" font-weight="bold" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">99%</text>
+<circle cx="662" cy="282" r="4" fill="#3fb950"/>
+<text x="672" y="286" fill="#3fb950" font-size="12.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Sécurité</text>
+<text x="42" y="320" fill="#e6edf3" font-size="13.5" font-weight="normal" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Univ. Paul Valéry (Béziers)</text>
+<text x="332" y="320" fill="#8b949e" font-size="13.5" font-weight="normal" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Béziers</text>
+<text x="450" y="320" fill="#e6edf3" font-size="13.5" font-weight="normal" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">84%</text>
+<text x="550" y="320" fill="#58a6ff" font-size="13.5" font-weight="bold" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">99%</text>
+<circle cx="662" cy="316" r="4" fill="#3fb950"/>
+<text x="672" y="320" fill="#3fb950" font-size="12.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Sécurité</text>
+<text x="42" y="354" fill="#e6edf3" font-size="13.5" font-weight="normal" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Univ. Toulouse III</text>
+<text x="332" y="354" fill="#8b949e" font-size="13.5" font-weight="normal" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Toulouse</text>
+<text x="450" y="354" fill="#e6edf3" font-size="13.5" font-weight="normal" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">45%</text>
+<text x="550" y="354" fill="#58a6ff" font-size="13.5" font-weight="bold" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">56%</text>
+<circle cx="662" cy="350" r="4" fill="#d9a441"/>
+<text x="672" y="354" fill="#d9a441" font-size="12.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Cible</text>
+<text x="42" y="388" fill="#e6edf3" font-size="13.5" font-weight="normal" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Univ. de Montpellier</text>
+<text x="332" y="388" fill="#8b949e" font-size="13.5" font-weight="normal" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Montpellier</text>
+<text x="450" y="388" fill="#e6edf3" font-size="13.5" font-weight="normal" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">33%</text>
+<text x="550" y="388" fill="#58a6ff" font-size="13.5" font-weight="bold" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">41%</text>
+<circle cx="662" cy="384" r="4" fill="#d9a441"/>
+<text x="672" y="388" fill="#d9a441" font-size="12.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Cible</text>
+<text x="42" y="440" fill="#58a6ff" font-size="12">Estimé (toi) = ordre de grandeur de tes chances, calculé sur les admis 2025 — pas une probabilité individuelle.</text>
+<text x="42" y="460" fill="#8b949e" font-size="12">Code + lien de la fiche officielle fournis pour chaque formation.</text>
 </svg>
