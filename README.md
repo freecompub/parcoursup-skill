@@ -54,22 +54,43 @@ git clone https://github.com/freecompub/parcoursup-skill
 cp -R parcoursup-skill/skills/parcoursup ~/.claude/skills/
 ```
 
-### 3. N'importe quelle autre IA / agent (ChatGPT, Cursor, agent maison…)
+### 3. N'importe quelle autre IA / agent (ChatGPT, Cursor, Gemini, agent maison…)
 
-Le cœur de la skill est **un seul script sans dépendances**. Deux façons de t'en servir :
+La skill ne dépend de rien de propriétaire : c'est **un fichier d'instructions**
+([`SKILL.md`](skills/parcoursup/SKILL.md)) + **un script CLI sans dépendances**
+(`scripts/psup.py`). La bonne méthode dépend de ce que ton IA sait faire.
 
-**a) Donner les instructions à ton IA.** Colle le contenu de
-[`skills/parcoursup/SKILL.md`](skills/parcoursup/SKILL.md) dans le prompt système / les
-instructions de ton agent, et assure-toi qu'il peut exécuter des commandes shell dans le
-dossier cloné. Il saura alors appeler les commandes ci-dessous.
+**Cas A — ton IA peut exécuter du code / des commandes**
+(ChatGPT avec Code Interpreter, Cursor, un agent avec *tool-use*, etc.)
 
-**b) L'utiliser directement en ligne de commande** (sans aucune IA) :
+1. Clone le dépôt là où l'IA peut lire les fichiers et lancer des commandes :
+   ```bash
+   git clone https://github.com/freecompub/parcoursup-skill
+   ```
+2. Donne-lui ces instructions (prompt système ou premier message) :
+   > Tu es un assistant d'orientation Parcoursup. Lis le fichier
+   > `parcoursup-skill/skills/parcoursup/SKILL.md` et suis-le à la lettre. Pour répondre,
+   > exécute les commandes `python3 parcoursup-skill/skills/parcoursup/scripts/psup.py …`
+   > et appuie-toi UNIQUEMENT sur leur sortie — n'invente aucun chiffre, aucune formation.
+3. L'IA appelle alors les commandes (`affinity`, `search`, `match`, `fiche`…) et
+   construit une liste de vœux à partir des vrais chiffres.
+
+**Cas B — ton IA ne peut pas exécuter de code** (chat simple, sans outils)
+
+Tu lances les commandes toi-même (section *Utilisation* ci-dessous) et tu **colles leur
+sortie** dans la conversation ; l'IA l'interprète et te conseille. Astuce : colle d'abord
+le contenu de [`SKILL.md`](skills/parcoursup/SKILL.md), pour qu'elle sache quelles
+commandes te proposer et comment lire les colonnes.
+
+**Sans aucune IA**, enfin, le script se suffit à lui-même :
 
 ```bash
 git clone https://github.com/freecompub/parcoursup-skill
 cd parcoursup-skill/skills/parcoursup
 python3 scripts/psup.py specialites
 ```
+
+Dans tous les cas : aucune clé, aucun compte, aucun connecteur — juste Python 3.9+.
 
 ---
 
