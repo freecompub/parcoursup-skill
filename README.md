@@ -1,5 +1,7 @@
 # 🎓 Parcoursup — ton assistant d'orientation post-bac
 
+[![License: MIT](https://img.shields.io/github/license/freecompub/parcoursup-skill?style=flat-square)](LICENSE) ![Stars](https://img.shields.io/github/stars/freecompub/parcoursup-skill?style=flat-square) ![Python](https://img.shields.io/badge/python-3.9%2B-blue?style=flat-square) ![Zero dependencies](https://img.shields.io/badge/dependencies-none-success?style=flat-square) ![Données officielles](https://img.shields.io/badge/donn%C3%A9es-officielles%20MESR%2FSIES-blueviolet?style=flat-square)
+
 Un assistant qui **construit ta liste de vœux Parcoursup** à partir de tes **spécialités
 de terminale** et de ce que tu veux faire. Tu lui **parles normalement** ; il va chercher
 les formations, lit leurs critères d'admission et croise tout ça avec ton profil — en
