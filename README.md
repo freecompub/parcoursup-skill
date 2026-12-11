@@ -10,7 +10,7 @@ fac par fac, le **taux d'accès**, la **réussite**, la **valeur ajoutée** et l
 > principal, ni le psy-EN. Il n'annonce jamais une probabilité d'admission
 > individuelle : il décrit des cohortes passées. Le choix des vœux appartient au candidat.
 
-- **Aucune clé d'API, aucun compte, aucune dépendance à installer.** Python 3.9+, stdlib uniquement.
+- **Aucune clé d'API, aucun compte, aucun connecteur, aucune dépendance à installer.** Python 3.9+, stdlib uniquement — le script appelle directement les API publiques en HTTP (`urllib`). **Pas de data.gouv, pas de connecteur MCP**, rien à brancher.
 - **Sources 100 % officielles** : API du ministère (MESR/SIES), fiches publiques Parcoursup, notes flash SIES.
 - **Compatible avec n'importe quelle IA** : le cœur est un script CLI (`psup.py`) que tout agent capable d'exécuter des commandes peut utiliser.
 

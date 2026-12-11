@@ -10,7 +10,7 @@ Base : `https://data.enseignementsup-recherche.gouv.fr/api/explore/v2.1/catalog/
 Les jeux de données référencés sur data.gouv.fr pointent vers cette API : c'est la
 même donnée, mais interrogeable avec filtres, tris et agrégations, sans télécharger
 le fichier. Le connecteur data.gouv.fr sert à *découvrir* un jeu de données ; cette
-API sert à l'*exploiter*.
+API sert à l'*exploiter*. La skill elle-même **n'utilise aucun connecteur** : `psup.py` appelle directement cette API (et les fiches Parcoursup + le fichier Zenodo de la note flash SIES) en HTTP via `urllib`.
 
 | dataset_id | contenu | granularité |
 |---|---|---|
