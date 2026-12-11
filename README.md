@@ -59,6 +59,19 @@ Parle-lui en langage naturel, par exemple :
 
 ---
 
+## 📊 Un classement basé sur les données officielles
+
+Au-delà du taux d'accès, la skill te montre **où l'on réussit vraiment** — grâce à la
+**valeur ajoutée** publiée par le ministère (SIES) : l'écart entre la réussite réelle
+d'une fac et celle qu'on attendrait vu le profil de ses étudiants.
+
+![Classement des licences de droit par valeur ajoutée (données SIES, session 2025)](assets/classement.svg)
+
+Pas de classement « marketing » : rien que des chiffres officiels, avec leurs limites
+affichées honnêtement (la valeur ajoutée peut aussi refléter les pratiques de notation).
+
+---
+
 ## 🚀 Comment l'activer
 
 **Dans Claude Code** — deux lignes, puis tu lui parles d'orientation :
