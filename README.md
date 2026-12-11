@@ -11,6 +11,20 @@ s'appuyant **uniquement sur les données officielles** (ministère, Parcoursup).
 
 ---
 
+## 👀 Aperçu
+
+![Démo : une question en langage naturel, une liste de vœux classée en retour](assets/demo.svg)
+
+**Avant** — tu lui parles normalement :
+
+> *« J'ai maths + physique-chimie, mention très bien, je vise une licence d'informatique en Occitanie. »*
+
+**Après** — il te rend une **liste équilibrée** (sécurité / cible / ambition), chaque
+formation avec son **taux d'accès**, ses **critères d'admission** et le **lien de sa fiche
+officielle** — en s'appuyant uniquement sur les données publiques, sans jamais inventer un chiffre.
+
+---
+
 ## 💬 Ce que tu peux lui demander
 
 Parle-lui en langage naturel, par exemple :
