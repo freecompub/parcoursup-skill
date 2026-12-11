@@ -94,35 +94,49 @@ Dans tous les cas : aucune clé, aucun compte, aucun connecteur — juste Python
 
 ---
 
-## Utilisation (exemples)
+## Utilisation — exemples de prompts
+
+Quand la skill est active (Claude Code) ou donnée à ton IA (cas A ci-dessus), tu lui
+parles **en langage naturel** : elle choisit et exécute les bonnes commandes, puis te
+répond. Exemples de ce que tu peux dire :
+
+- 🧭 *« J'ai pris SES et HGGSP en terminale, je vise mention bien et je veux faire du
+  droit. Qu'est-ce que je peux viser ? »*
+  → part de ta doublette de spécialités, cherche les formations et les classe par chances.
+- 📍 *« Montre-moi les licences de droit publiques et en présentiel dans le Nord. »*
+  → liste les formations réelles avec leurs taux d'accès.
+- 📋 *« Quels critères regarde la fac de droit de Lille, et qu'est-ce que je dois mettre
+  en avant dans mon dossier ? »*
+  → lit la grille d'examen des vœux votée par **cette** commission.
+- 🎯 *« Avec une mention très bien, dans quelles facs de droit réussit-on le mieux ? »*
+  → réussite par mention **et** valeur ajoutée par établissement (données officielles SIES).
+- 💼 *« Après une licence de droit, quels masters et quels débouchés ? »*
+  → passerelles licence→master et insertion des diplômés par fac.
+- 🗳️ *« Construis-moi une liste de 10 vœux en droit, équilibrée, avec au moins 3
+  sécurités près de chez moi. »*
+  → combine tout ce qui précède et propose une liste argumentée en paliers
+  **sécurité / cible / ambition**.
+
+La skill ne décide jamais à ta place et n'invente aucun chiffre : chaque recommandation
+s'appuie sur des données, avec le **code et le lien de la fiche** pour que tu vérifies.
+
+<details>
+<summary><b>Commandes CLI équivalentes</b> (pour un usage direct, sans IA)</summary>
 
 ```bash
 cd skills/parcoursup
-
-# 1. Partir de ses spécialités : quelles familles de formations ?
 python3 scripts/psup.py affinity --spe ses --spe hggsp --by-lift
-
-# 2. Lister des licences de droit publiques, en présentiel, dans une académie
 python3 scripts/psup.py search --fili Licence --discipline Droit --public --presentiel --dep 59
-
-# 3. Croiser son profil (spés + mention visée + secteur)
 python3 scripts/psup.py match --spe ses --spe hggsp --mention tb --discipline Droit --academie Lille
-
-# 4. Lire la grille de critères d'une formation (par son code)
 python3 scripts/psup.py fiche 20947 --short
-
-# 5. Réussite + valeur ajoutée par établissement (données officielles SIES)
 python3 scripts/psup.py reussite-etab --discipline Droit --sort va
-
-# 6. Débouchés en master par établissement
 python3 scripts/psup.py insertion --discipline Droit --sort salaire
-
-# 7. Quels masters après une licence
 python3 scripts/psup.py masters --licence Droit
 ```
 
-Chaque commande affiche une légende qui explique ses colonnes. `--help` est disponible
-sur chacune (`python3 scripts/psup.py match --help`).
+Chaque commande affiche une légende qui explique ses colonnes ; `--help` est disponible
+sur chacune.
+</details>
 
 ---
 
